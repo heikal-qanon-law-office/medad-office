@@ -1,8 +1,26 @@
 /* مِداد — Service Worker: تشغيل أوفلاين بدون أي اتصال */
-const CACHE = 'medad-v3';
+const CACHE = 'medad-v4';
 const ASSETS = [
-  './', 'index.html', 'style.css', 'fonts.css', 'app.js', 'manifest.webmanifest',
-  'logo.webp', 'app-icon-192.png', 'app-icon-512.png'
+  './',
+  'index.html',
+  'style.css',
+  'fonts.css',
+  'app.js',
+  'manifest.webmanifest',
+  'logo.webp',
+  'app-icon-192.png',
+  'app-icon-512.png',
+  'favicon.svg',
+  'fonts/amiri-400-arabic.woff2',
+  'fonts/amiri-400-latin.woff2',
+  'fonts/amiri-700-arabic.woff2',
+  'fonts/amiri-700-latin.woff2',
+  'fonts/tajawal-400-arabic.woff2',
+  'fonts/tajawal-400-latin.woff2',
+  'fonts/tajawal-500-arabic.woff2',
+  'fonts/tajawal-500-latin.woff2',
+  'fonts/tajawal-700-arabic.woff2',
+  'fonts/tajawal-700-latin.woff2'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
