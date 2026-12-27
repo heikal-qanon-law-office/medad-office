@@ -1,5 +1,5 @@
 /* مِداد — Service Worker: تشغيل أوفلاين بدون أي اتصال */
-const CACHE = 'medad-v6';
+const CACHE = 'medad-v7';
 const ASSETS = [
   './',
   'index.html',
