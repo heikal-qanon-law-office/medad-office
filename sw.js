@@ -1,8 +1,8 @@
 /* مِداد — Service Worker: تشغيل أوفلاين بدون أي اتصال */
-const CACHE = 'medad-v2';
+const CACHE = 'medad-v3';
 const ASSETS = [
   './', 'index.html', 'style.css', 'fonts.css', 'app.js', 'manifest.webmanifest',
-  'logo.webp', 'icon-192.png', 'icon-512.png'
+  'logo.webp', 'app-icon-192.png', 'app-icon-512.png'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
