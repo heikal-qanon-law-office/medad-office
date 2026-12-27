@@ -98,7 +98,7 @@ input,select,textarea{font-family:inherit;font-size:1rem;color:var(--ink)}
 .grid.k3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .grid.k4{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (min-width:700px){.grid.k4{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media (max-width:560px){.grid.k2,.grid.k3{grid-template-columns:1fr}}
+@media (max-width:560px){.grid.k2{grid-template-columns:1fr}.grid.k3{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.grid.k3 .kpi{padding:10px 10px}.grid.k3 .kpi b{font-size:1.02rem}.grid.k3 .kpi span{font-size:.7rem;line-height:1.2}}
 .sectionhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 10px}
 .sectionhead h1,.sectionhead h2{margin:0}
 
